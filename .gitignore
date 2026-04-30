@@ -36,10 +36,37 @@ Thumbs.db
 .ipynb_checkpoints/
 
 # Local tool / temp files
-.codex
 *.log
 tmp/
 temp/
 
 # Raw dataset should stay local only
 data/raw/
+
+# Project-generated artifacts and large binaries
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+
+# Generated feature/cache arrays
+data/processed/**/early_fusion_cache/
+data/processed/**/sequence_embeddings*/
+data/processed/**/*.npy
+data/processed/**/*.npz
+
+# Generated external checkpoint stores
+external/**/save/
+
+# Local dataset media
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.avi
+*.mov
+

@@ -1,0 +1,200 @@
+2026-03-09 18:30:26,368 - speechbrain.utils.quirks - INFO - Applied quirks (see `speechbrain.utils.quirks`): [disable_jit_profiling, allow_tf32]
+2026-03-09 18:30:26,369 - speechbrain.utils.quirks - INFO - Excluded quirks specified by the `SB_DISABLE_QUIRKS` environment (comma-separated list): []
+2026-03-09 18:30:26,369 - speechbrain.core - INFO - Beginning experiment!
+2026-03-09 18:30:26,369 - speechbrain.core - INFO - Experiment folder: C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968
+2026-03-09 18:30:27,302 - speechbrain.utils.superpowers - DEBUG - annotated-doc==0.0.4
+anyio==4.12.1
+audioread==3.1.0
+certifi==2026.2.25
+cffi==2.0.0
+charset-normalizer==3.4.4
+click==8.3.1
+colorama==0.4.6
+decorator==5.2.1
+exceptiongroup==1.3.1
+filelock==3.20.0
+fsspec==2025.12.0
+h11==0.16.0
+hf-xet==1.3.2
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==0.36.2
+HyperPyYAML==1.2.3
+idna==3.11
+Jinja2==3.1.6
+joblib==1.5.3
+lazy_loader==0.4
+librosa==0.11.0
+llvmlite==0.46.0
+markdown-it-py==4.0.0
+MarkupSafe==3.0.2
+mdurl==0.1.2
+mpmath==1.3.0
+msgpack==1.1.2
+networkx==3.4.2
+numba==0.64.0
+numpy==2.2.6
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1769093650/work
+pillow==12.0.0
+platformdirs==4.9.2
+pooch==1.9.0
+pycparser==3.0
+Pygments==2.19.2
+PyYAML==6.0.3
+regex==2026.2.28
+requests==2.32.5
+rich==14.3.3
+ruamel.yaml==0.18.17
+ruamel.yaml.clib==0.2.15
+safetensors==0.7.0
+scikit-learn==1.7.2
+scipy==1.15.3
+sentencepiece==0.2.1
+shellingham==1.5.4
+sounddevice==0.5.5
+soundfile==0.13.1
+soxr==1.0.0
+speechbrain==1.0.3
+sympy==1.14.0
+threadpoolctl==3.6.0
+tokenizers==0.22.2
+torch==2.10.0+cu128
+torchaudio==2.10.0+cu128
+torchvision==0.25.0+cu128
+tqdm==4.67.3
+transformers==4.57.1
+typer==0.24.1
+typing_extensions==4.15.0
+urllib3==2.6.3
+
+
+2026-03-09 18:30:27,410 - speechbrain.core - INFO - Run option ckpt_interval_minutes from hparams is used
+2026-03-09 18:30:27,522 - speechbrain.core - INFO - Gradscaler enabled: `False`
+2026-03-09 18:30:27,522 - speechbrain.core - INFO - Using training precision: `--precision=fp32`
+2026-03-09 18:30:27,522 - speechbrain.core - INFO - Using evaluation precision: `--eval_precision=fp32`
+2026-03-09 18:30:27,522 - speechbrain.core - INFO - RavdessEmoBrain Model Statistics:
+* Total Number of Trainable Parameters: 5.5M
+* Total Number of Parameters: 5.5M
+* Trainable Parameters represent 100.0000% of the total size.
+2026-03-09 18:30:27,522 - speechbrain.utils.checkpoints - INFO - Would load a checkpoint here, but none found yet.
+2026-03-09 18:30:27,522 - speechbrain.utils.epoch_loop - INFO - Going into epoch 1
+2026-03-09 18:30:43,098 - speechbrain.utils.train_logger - INFO - Epoch: 1, lr: 2.52e-05 - train loss: 8.29 - valid loss: 9.63, valid acc: 3.12e-01, valid uar: 2.93e-01
+2026-03-09 18:30:43,273 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-30-43+00
+2026-03-09 18:30:43,295 - speechbrain.utils.epoch_loop - INFO - Going into epoch 2
+2026-03-09 18:30:56,380 - speechbrain.utils.train_logger - INFO - Epoch: 2, lr: 4.82e-05 - train loss: 5.82 - valid loss: 8.96, valid acc: 3.54e-01, valid uar: 3.36e-01
+2026-03-09 18:30:56,569 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-30-56+00
+2026-03-09 18:30:56,611 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-30-43+00
+2026-03-09 18:30:56,611 - speechbrain.utils.epoch_loop - INFO - Going into epoch 3
+2026-03-09 18:31:09,658 - speechbrain.utils.train_logger - INFO - Epoch: 3, lr: 7.01e-05 - train loss: 5.46 - valid loss: 8.78, valid acc: 3.92e-01, valid uar: 3.67e-01
+2026-03-09 18:31:09,848 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-09+00
+2026-03-09 18:31:09,891 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-30-56+00
+2026-03-09 18:31:09,891 - speechbrain.utils.epoch_loop - INFO - Going into epoch 4
+2026-03-09 18:31:23,140 - speechbrain.utils.train_logger - INFO - Epoch: 4, lr: 9.09e-05 - train loss: 5.02 - valid loss: 9.75, valid acc: 3.87e-01, valid uar: 3.67e-01
+2026-03-09 18:31:23,331 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-23+00
+2026-03-09 18:31:23,384 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-09+00
+2026-03-09 18:31:23,384 - speechbrain.utils.epoch_loop - INFO - Going into epoch 5
+2026-03-09 18:31:36,335 - speechbrain.utils.train_logger - INFO - Epoch: 5, lr: 6.69e-05 - train loss: 4.34 - valid loss: 8.03, valid acc: 4.71e-01, valid uar: 4.49e-01
+2026-03-09 18:31:36,521 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-36+00
+2026-03-09 18:31:36,572 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-23+00
+2026-03-09 18:31:36,572 - speechbrain.utils.epoch_loop - INFO - Going into epoch 6
+2026-03-09 18:31:49,543 - speechbrain.utils.train_logger - INFO - Epoch: 6, lr: 4.39e-05 - train loss: 3.10 - valid loss: 8.32, valid acc: 4.33e-01, valid uar: 4.10e-01
+2026-03-09 18:31:49,719 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-49+00
+2026-03-09 18:31:49,775 - speechbrain.utils.epoch_loop - INFO - Going into epoch 7
+2026-03-09 18:32:02,815 - speechbrain.utils.train_logger - INFO - Epoch: 7, lr: 2.19e-05 - train loss: 1.89 - valid loss: 7.65, valid acc: 5.08e-01, valid uar: 4.88e-01
+2026-03-09 18:32:02,987 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-02+00
+2026-03-09 18:32:03,082 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-36+00
+2026-03-09 18:32:03,095 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-31-49+00
+2026-03-09 18:32:03,095 - speechbrain.utils.epoch_loop - INFO - Going into epoch 8
+2026-03-09 18:32:16,050 - speechbrain.utils.train_logger - INFO - Epoch: 8, lr: 1.00e-06 - train loss: 1.06 - valid loss: 7.49, valid acc: 5.42e-01, valid uar: 5.23e-01
+2026-03-09 18:32:16,215 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-16+00
+2026-03-09 18:32:16,286 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-02+00
+2026-03-09 18:32:16,286 - speechbrain.utils.epoch_loop - INFO - Going into epoch 9
+2026-03-09 18:32:29,173 - speechbrain.utils.train_logger - INFO - Epoch: 9, lr: 2.09e-05 - train loss: 8.80e-01 - valid loss: 8.00, valid acc: 5.21e-01, valid uar: 5.04e-01
+2026-03-09 18:32:29,348 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-29+00
+2026-03-09 18:32:29,414 - speechbrain.utils.epoch_loop - INFO - Going into epoch 10
+2026-03-09 18:32:42,388 - speechbrain.utils.train_logger - INFO - Epoch: 10, lr: 3.99e-05 - train loss: 1.09 - valid loss: 7.88, valid acc: 5.12e-01, valid uar: 4.96e-01
+2026-03-09 18:32:42,559 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-42+00
+2026-03-09 18:32:42,661 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-29+00
+2026-03-09 18:32:42,661 - speechbrain.utils.epoch_loop - INFO - Going into epoch 11
+2026-03-09 18:32:55,685 - speechbrain.utils.train_logger - INFO - Epoch: 11, lr: 5.80e-05 - train loss: 1.50 - valid loss: 8.19, valid acc: 5.38e-01, valid uar: 5.35e-01
+2026-03-09 18:32:55,868 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-55+00
+2026-03-09 18:32:55,990 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-42+00
+2026-03-09 18:32:56,006 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-16+00
+2026-03-09 18:32:56,008 - speechbrain.utils.epoch_loop - INFO - Going into epoch 12
+2026-03-09 18:33:08,952 - speechbrain.utils.train_logger - INFO - Epoch: 12, lr: 7.52e-05 - train loss: 2.17 - valid loss: 9.33, valid acc: 4.38e-01, valid uar: 4.30e-01
+2026-03-09 18:33:09,136 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-08+00
+2026-03-09 18:33:09,209 - speechbrain.utils.epoch_loop - INFO - Going into epoch 13
+2026-03-09 18:33:22,228 - speechbrain.utils.train_logger - INFO - Epoch: 13, lr: 5.53e-05 - train loss: 1.74 - valid loss: 8.99, valid acc: 4.17e-01, valid uar: 4.02e-01
+2026-03-09 18:33:22,403 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-22+00
+2026-03-09 18:33:22,529 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-08+00
+2026-03-09 18:33:22,529 - speechbrain.utils.epoch_loop - INFO - Going into epoch 14
+2026-03-09 18:33:35,611 - speechbrain.utils.train_logger - INFO - Epoch: 14, lr: 3.64e-05 - train loss: 1.18 - valid loss: 6.99, valid acc: 5.54e-01, valid uar: 5.47e-01
+2026-03-09 18:33:35,790 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-35+00
+2026-03-09 18:33:35,922 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-22+00
+2026-03-09 18:33:35,932 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-32-55+00
+2026-03-09 18:33:35,943 - speechbrain.utils.epoch_loop - INFO - Going into epoch 15
+2026-03-09 18:33:48,989 - speechbrain.utils.train_logger - INFO - Epoch: 15, lr: 1.83e-05 - train loss: 8.12e-01 - valid loss: 8.78, valid acc: 5.00e-01, valid uar: 4.80e-01
+2026-03-09 18:33:49,166 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-48+00
+2026-03-09 18:33:49,262 - speechbrain.utils.epoch_loop - INFO - Going into epoch 16
+2026-03-09 18:34:02,253 - speechbrain.utils.train_logger - INFO - Epoch: 16, lr: 1.00e-06 - train loss: 3.01e-01 - valid loss: 7.73, valid acc: 5.58e-01, valid uar: 5.51e-01
+2026-03-09 18:34:02,434 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-02+00
+2026-03-09 18:34:02,586 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-48+00
+2026-03-09 18:34:02,588 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-33-35+00
+2026-03-09 18:34:02,598 - speechbrain.utils.epoch_loop - INFO - Going into epoch 17
+2026-03-09 18:34:15,503 - speechbrain.utils.train_logger - INFO - Epoch: 17, lr: 1.75e-05 - train loss: 3.10e-01 - valid loss: 8.51, valid acc: 5.00e-01, valid uar: 4.88e-01
+2026-03-09 18:34:15,691 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-15+00
+2026-03-09 18:34:15,795 - speechbrain.utils.epoch_loop - INFO - Going into epoch 18
+2026-03-09 18:34:28,743 - speechbrain.utils.train_logger - INFO - Epoch: 18, lr: 3.31e-05 - train loss: 3.32e-01 - valid loss: 8.65, valid acc: 5.25e-01, valid uar: 5.35e-01
+2026-03-09 18:34:28,918 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-28+00
+2026-03-09 18:34:29,094 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-15+00
+2026-03-09 18:34:29,094 - speechbrain.utils.epoch_loop - INFO - Going into epoch 19
+2026-03-09 18:34:42,089 - speechbrain.utils.train_logger - INFO - Epoch: 19, lr: 4.81e-05 - train loss: 5.88e-01 - valid loss: 10.63, valid acc: 4.33e-01, valid uar: 4.30e-01
+2026-03-09 18:34:42,275 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-42+00
+2026-03-09 18:34:42,443 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-28+00
+2026-03-09 18:34:42,443 - speechbrain.utils.epoch_loop - INFO - Going into epoch 20
+2026-03-09 18:34:55,453 - speechbrain.utils.train_logger - INFO - Epoch: 20, lr: 6.23e-05 - train loss: 8.34e-01 - valid loss: 9.88, valid acc: 4.63e-01, valid uar: 4.61e-01
+2026-03-09 18:34:55,641 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-55+00
+2026-03-09 18:34:55,818 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-42+00
+2026-03-09 18:34:55,818 - speechbrain.utils.epoch_loop - INFO - Going into epoch 21
+2026-03-09 18:35:08,766 - speechbrain.utils.train_logger - INFO - Epoch: 21, lr: 4.59e-05 - train loss: 1.03 - valid loss: 8.66, valid acc: 5.04e-01, valid uar: 4.84e-01
+2026-03-09 18:35:08,974 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-08+00
+2026-03-09 18:35:09,153 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-55+00
+2026-03-09 18:35:09,153 - speechbrain.utils.epoch_loop - INFO - Going into epoch 22
+2026-03-09 18:35:22,122 - speechbrain.utils.train_logger - INFO - Epoch: 22, lr: 3.02e-05 - train loss: 6.80e-01 - valid loss: 9.56, valid acc: 4.83e-01, valid uar: 4.61e-01
+2026-03-09 18:35:22,306 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-22+00
+2026-03-09 18:35:22,493 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-08+00
+2026-03-09 18:35:22,494 - speechbrain.utils.epoch_loop - INFO - Going into epoch 23
+2026-03-09 18:35:35,444 - speechbrain.utils.train_logger - INFO - Epoch: 23, lr: 1.53e-05 - train loss: 2.18e-01 - valid loss: 8.49, valid acc: 5.33e-01, valid uar: 5.20e-01
+2026-03-09 18:35:35,617 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-35+00
+2026-03-09 18:35:35,820 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-22+00
+2026-03-09 18:35:35,820 - speechbrain.utils.epoch_loop - INFO - Going into epoch 24
+2026-03-09 18:35:48,874 - speechbrain.utils.train_logger - INFO - Epoch: 24, lr: 1.00e-06 - train loss: 1.39e-01 - valid loss: 8.55, valid acc: 5.38e-01, valid uar: 5.20e-01
+2026-03-09 18:35:49,058 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-48+00
+2026-03-09 18:35:49,258 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-35+00
+2026-03-09 18:35:49,258 - speechbrain.utils.epoch_loop - INFO - Going into epoch 25
+2026-03-09 18:36:02,291 - speechbrain.utils.train_logger - INFO - Epoch: 25, lr: 1.46e-05 - train loss: 1.23e-01 - valid loss: 8.29, valid acc: 5.58e-01, valid uar: 5.51e-01
+2026-03-09 18:36:02,471 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-02+00
+2026-03-09 18:36:02,691 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-34-02+00
+2026-03-09 18:36:02,704 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-35-48+00
+2026-03-09 18:36:02,705 - speechbrain.utils.epoch_loop - INFO - Going into epoch 26
+2026-03-09 18:36:15,792 - speechbrain.utils.train_logger - INFO - Epoch: 26, lr: 2.75e-05 - train loss: 2.18e-01 - valid loss: 8.04, valid acc: 5.71e-01, valid uar: 5.59e-01
+2026-03-09 18:36:15,973 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-15+00
+2026-03-09 18:36:16,143 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-02+00
+2026-03-09 18:36:16,143 - speechbrain.utils.epoch_loop - INFO - Going into epoch 27
+2026-03-09 18:36:32,773 - speechbrain.utils.train_logger - INFO - Epoch: 27, lr: 3.98e-05 - train loss: 1.87e-01 - valid loss: 11.04, valid acc: 4.38e-01, valid uar: 4.26e-01
+2026-03-09 18:36:32,919 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-32+00
+2026-03-09 18:36:33,018 - speechbrain.utils.epoch_loop - INFO - Going into epoch 28
+2026-03-09 18:36:46,013 - speechbrain.utils.train_logger - INFO - Epoch: 28, lr: 5.16e-05 - train loss: 4.42e-01 - valid loss: 9.88, valid acc: 4.58e-01, valid uar: 4.49e-01
+2026-03-09 18:36:46,185 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-46+00
+2026-03-09 18:36:46,420 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-32+00
+2026-03-09 18:36:46,420 - speechbrain.utils.epoch_loop - INFO - Going into epoch 29
+2026-03-09 18:36:59,541 - speechbrain.utils.train_logger - INFO - Epoch: 29, lr: 3.80e-05 - train loss: 5.20e-01 - valid loss: 9.08, valid acc: 4.83e-01, valid uar: 4.57e-01
+2026-03-09 18:36:59,727 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-59+00
+2026-03-09 18:36:59,959 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-46+00
+2026-03-09 18:36:59,969 - speechbrain.utils.epoch_loop - INFO - Going into epoch 30
+2026-03-09 18:37:13,144 - speechbrain.utils.train_logger - INFO - Epoch: 30, lr: 2.51e-05 - train loss: 3.05e-01 - valid loss: 8.00, valid acc: 5.67e-01, valid uar: 5.51e-01
+2026-03-09 18:37:13,329 - speechbrain.utils.checkpoints - INFO - Saved an end-of-epoch checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-37-13+00
+2026-03-09 18:37:13,583 - speechbrain.utils.checkpoints - INFO - Deleted checkpoint in C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-59+00
+2026-03-09 18:37:13,585 - speechbrain.utils.checkpoints - INFO - Loading a checkpoint from C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\results\ECAPA-TDNN\1968\save\CKPT+2026-03-09+18-36-15+00
+2026-03-09 18:37:13,728 - speechbrain.dataio.dataloader - DEBUG - SaveableDataLoader was requested to load a checkpoint, but the DataLoader has already been iterated. The DataLoader file will be ignored. This is normal in evaluation, when a checkpoint is loaded just to retrieve the best model.
+2026-03-09 18:37:15,421 - speechbrain.utils.train_logger - INFO - Epoch loaded: 26 - test loss: 7.01, test acc: 5.46e-01, test uar: 5.35e-01

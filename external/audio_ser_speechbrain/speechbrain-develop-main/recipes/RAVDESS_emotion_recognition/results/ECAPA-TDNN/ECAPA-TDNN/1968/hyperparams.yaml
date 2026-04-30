@@ -1,0 +1,158 @@
+# Generated 2026-03-09 from:
+# C:\Users\NannanLi\Desktop\speechbrain-develop\recipes\RAVDESS_emotion_recognition\hparams\train_ravdess.yaml
+# yamllint disable
+# ############################################################################
+# RAVDESS Speech Emotion Recognition — ECAPA-TDNN Baseline
+#
+# 8-class clip-level SER using ECAPA-TDNN + Fbank features.
+# Actor-independent split: train=01-16, val=17-20, test=21-24.
+# Best checkpoint is selected by highest validation UAR.
+#
+# Adapted from recipes/IEMOCAP/emotion_recognition/hparams/train.yaml
+# ############################################################################
+
+# Reproducibility
+seed: 1968
+__set_seed: !apply:speechbrain.utils.seed.seed_everything [1968]
+
+# ── Paths ──────────────────────────────────────────────────────────────────
+# Manifest files produced by prepare_ravdess.py
+metadata_dir: C:/Users/NannanLi/Desktop/speechbrain-develop/metadata
+
+train_annotation: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/metadata/train.json
+valid_annotation: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/metadata/valid.json
+test_annotation: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/metadata/test.json
+
+# Training outputs (checkpoints, logs)
+results_root: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN
+output_folder: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968
+save_folder: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968/save
+train_log: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968/train_log.txt
+
+# Prediction and embedding output roots (also used by evaluate.py / export_embeddings.py)
+predictions_dir: 
+  C:/Users/NannanLi/Desktop/speechbrain-develop/outputs/predictions
+embeddings_dir: C:/Users/NannanLi/Desktop/speechbrain-develop/outputs/embeddings
+
+# Skip data preparation inside train.py (we run prepare_ravdess.py separately)
+skip_prep: true
+
+# ── Task ───────────────────────────────────────────────────────────────────
+# Number of emotion classes (fixed at 8 for RAVDESS)
+out_n_neurons: 8
+
+# ── Training hyperparameters ───────────────────────────────────────────────
+# To run a smoke test (1 epoch), use:
+#   python train.py hparams/train_ravdess.yaml --number_of_epochs 1
+number_of_epochs: 30
+batch_size: 8
+lr: 0.0001
+weight_decay: 0.00002
+base_lr: 0.000001
+max_lr: 0.0001
+# step_size ≈ 4 × (train_samples / batch_size) ≈ 4 × (960/8) = 480
+step_size: 480
+mode: exp_range   # CyclicLR mode
+gamma: 0.9998
+shuffle: true
+drop_last: false
+
+# ── Feature parameters ─────────────────────────────────────────────────────
+n_mels: 80
+left_frames: 0
+right_frames: 0
+deltas: false
+
+# ── DataLoader ─────────────────────────────────────────────────────────────
+# num_workers=0 is required on Windows
+dataloader_options:
+  batch_size: 8
+  shuffle: true
+  num_workers: 0
+  drop_last: false
+
+# ── Logger ─────────────────────────────────────────────────────────────────
+train_logger: !new:speechbrain.utils.train_logger.FileTrainLogger
+  save_file: 
+    C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968/train_log.txt
+
+ckpt_interval_minutes: 15
+
+# ── Model components ───────────────────────────────────────────────────────
+compute_features: &id001 !new:speechbrain.lobes.features.Fbank
+  n_mels: 80
+  left_frames: 0
+  right_frames: 0
+  deltas: false
+
+mean_var_norm: &id002 !new:speechbrain.processing.features.InputNormalization
+  norm_type: sentence
+  std_norm: false
+
+# ECAPA-TDNN (smaller variant, same as IEMOCAP recipe).
+# Outputs embedding of shape [batch, 1, 96].
+# The 96-dim L2-normalised vector is the clip-level embedding for fusion.
+embedding_model: &id003 !new:speechbrain.lobes.models.ECAPA_TDNN.ECAPA_TDNN
+  input_size: 80
+  channels: [512, 512, 512, 512, 1536]
+  kernel_sizes: [5, 3, 3, 3, 1]
+  dilations: [1, 2, 3, 4, 1]
+  attention_channels: 64
+  lin_neurons: 96
+
+# Cosine similarity classifier. Output shape [batch, 1, out_n_neurons].
+classifier: &id004 !new:speechbrain.lobes.models.ECAPA_TDNN.Classifier
+
+# ── Checkpointer ───────────────────────────────────────────────────────────
+# Best checkpoint is saved by max validation UAR.
+# Note: the Adam optimizer is automatically added to recoverables by
+# Brain.init_optimizers() — no need to list it here explicitly.
+  input_size: 96
+  out_neurons: 8
+
+# ── Loss ───────────────────────────────────────────────────────────────────
+# LogSoftmaxWrapper + AdditiveAngularMargin (same as IEMOCAP recipe).
+# Works with ECAPA Classifier's cosine-similarity outputs.
+compute_cost: !new:speechbrain.nnet.losses.LogSoftmaxWrapper
+  loss_fn: !new:speechbrain.nnet.losses.AdditiveAngularMargin
+    margin: 0.2
+    scale: 30
+
+# ── Optimizer & scheduler ──────────────────────────────────────────────────
+opt_class: !name:torch.optim.Adam
+  lr: 0.0001
+  weight_decay: 0.00002
+
+lr_annealing: &id006 !new:speechbrain.nnet.schedulers.CyclicLRScheduler
+  mode: exp_range
+  gamma: 0.9998
+  base_lr: 0.000001
+  max_lr: 0.0001
+  step_size: 480
+
+# ── Epoch loop ─────────────────────────────────────────────────────────────
+epoch_counter: &id005 !new:speechbrain.utils.epoch_loop.EpochCounter
+  limit: 30
+
+# ── Modules dict (passed to Brain) ────────────────────────────────────────
+modules:
+  compute_features: *id001
+  mean_var_norm: *id002
+  embedding_model: *id003
+  classifier: *id004
+checkpointer: !new:speechbrain.utils.checkpoints.Checkpointer
+  checkpoints_dir: 
+    C:/Users/NannanLi/Desktop/speechbrain-develop/recipes/RAVDESS_emotion_recognition/results/ECAPA-TDNN/1968/save
+  recoverables:
+    embedding_model: *id003
+    classifier: *id004
+    normalizer: *id002
+    counter: *id005
+    lr_annealing: *id006

@@ -149,16 +149,9 @@ dmypy.json
 **/pretrained_model_checkpoints/
 **/pretrained_models/
 
-# Results folders
-**/results/
-
 # Log folders
 **/log/
 
 # Mac OS
 .DS_Store
 
-
-# Experiment outputs (large files, not needed in git)
-outputs/
-results/
