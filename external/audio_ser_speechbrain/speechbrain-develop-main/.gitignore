@@ -155,3 +155,12 @@ dmypy.json
 # Mac OS
 .DS_Store
 
+# Keep RAVDESS artifacts needed to reproduce fusion
+!outputs/
+!outputs/**
+!recipes/RAVDESS_emotion_recognition/results/
+!recipes/RAVDESS_emotion_recognition/results/**
+
+# But keep large SpeechBrain training checkpoints out of git
+recipes/RAVDESS_emotion_recognition/results/**/save/
+recipes/RAVDESS_emotion_recognition/results/**/*.ckpt

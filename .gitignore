@@ -70,3 +70,12 @@ external/**/save/
 *.avi
 *.mov
 
+# Keep SpeechBrain artifacts needed to reproduce fusion
+!external/audio_ser_speechbrain/speechbrain-develop-main/outputs/
+!external/audio_ser_speechbrain/speechbrain-develop-main/outputs/**
+!external/audio_ser_speechbrain/speechbrain-develop-main/recipes/RAVDESS_emotion_recognition/results/
+!external/audio_ser_speechbrain/speechbrain-develop-main/recipes/RAVDESS_emotion_recognition/results/**
+
+# But keep large SpeechBrain training checkpoints out of git
+external/audio_ser_speechbrain/speechbrain-develop-main/recipes/RAVDESS_emotion_recognition/results/**/save/
+external/audio_ser_speechbrain/speechbrain-develop-main/recipes/RAVDESS_emotion_recognition/results/**/*.ckpt
